@@ -1,0 +1,17 @@
+# build
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# private data (token and personal settings)
+config.properties
+src/main/resources/config.properties
+
+# logs and exports
+logs/
+output/
+*.log

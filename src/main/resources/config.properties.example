@@ -1,0 +1,26 @@
+# Скопируйте файл в config.properties и укажите токен
+vk.api.token=<INSERT TOKEN HERE>
+vk.api.version=5.199
+vk.api.base.url=https://api.vk.com/method/
+vk.api.timeout.seconds=30
+
+# Город для сбора пользователей
+vk.city=Воронеж
+
+# Сколько пользователей собрать
+vk.users.min.count=5000
+
+# Размеры страниц
+vk.users.page.size=500
+vk.friends.page.size=500
+vk.groups.page.size=500
+
+# Сколько постов загрузить со стены
+vk.posts.count=100
+
+# Задержка между запросами в мс (не больше 3 запросов в секунду)
+vk.request.delay.ms=350
+
+# Папка для экспорта и файл лога
+output.dir=output
+log.file=logs/vk-api-client.log
